@@ -2,48 +2,47 @@
 
 # Scrooge Mcduck (Vae-Scrooge)
 
-独立开发者，remote-cmd 维护者，主要关注轻量化命令行工具、校园信息化系统与导航类开源项目。  
-目前重点方向包括远程命令执行工具、校园学生管理、智慧校园预约平台、旅行导航系统。
+> **独立开发者** · remote-cmd 唯一维护者 · 校园与导航类开源项目  
+> **Indie developer** · Sole maintainer of remote-cmd · Campus & navigation open-source projects
 
-Indie developer and sole maintainer of remote-cmd, focused on lightweight CLI tools, campus information systems, and navigation open-source projects.  
-Current focus: remote command execution tools, student management, smart campus reservation platform, and travel navigation system.
+---
 
-## 关于我 / About Me
+## 👨‍💻 关于我 / About Me
+
+**中文**
 
 - 独立开发者，热爱构建实用、轻量的开源工具
 - remote-cmd 唯一维护者
 - 喜欢把复杂的流程简化为好用的 CLI 或 Web 工具
 - 正在持续输出校园与生活类开源项目
 
+**English**
+
 - Indie developer passionate about building practical, lightweight open-source tools
 - Sole maintainer of remote-cmd
 - Love simplifying complex workflows into easy-to-use CLI or Web tools
 - Continuously shipping campus and life-oriented open-source projects
 
-## 技术栈 / Tech Stack
+---
 
-**后端与自动化 / Backend & Automation**
+## 🛠️ 技术栈 / Tech Stack
 
-`Python` `Flask` `Django` `WebSocket` `Git` `Linux`
+| 类别 / Category | 技术 / Technology |
+|---|---|
+| 后端与自动化 / Backend & Automation | `Python` `Flask` `Django` `WebSocket` `Git` `Linux` |
+| 前端 / Frontend | `React + Vite` `HTML/CSS` `JavaScript` |
+| 工具与部署 / Tools & Deployment | `Docker` `GitHub Actions` `CLI Tools` `SSH` |
 
-**前端 / Frontend**
+---
 
-`React + Vite` `HTML/CSS` `JavaScript`
-
-**工具与部署 / Tools & Deployment**
-
-`Docker` `GitHub Actions` `CLI Tools` `SSH`
-
-## 代表项目 / Featured Projects
+## 🚀 代表项目 / Featured Projects
 
 ### remote-cmd
 
-远程命令执行工具，用于在多台设备之间便捷地下发与执行指令，无需 Ansible DSL。
-
+远程命令执行工具，用于在多台设备之间便捷地下发与执行指令，无需 Ansible DSL。  
 A lightweight Python CLI + API for managing servers over SSH. Add hosts, run commands, transfer files, target groups by tags — no Ansible DSL required.
 
-**技术栈：** `Python` `WebSocket` `Flask`
-
+**技术栈：** `Python` `WebSocket` `Flask`  
 **Tech Stack:** `Python` `WebSocket` `Flask`
 
 **主要工作：**
@@ -56,13 +55,15 @@ A lightweight Python CLI + API for managing servers over SSH. Add hosts, run com
 - Designed remote command communication protocol, implemented command dispatch and result feedback
 - Independently maintained project iterations
 
+---
+
 ### SimpleStudentManager
 
-轻量级学生信息管理系统，适用于 C++ 初学者和小型教学场景。
-
+轻量级学生信息管理系统，适用于 C++ 初学者和小型教学场景。  
 A simple student management system for C++ beginners.
 
-**技术栈：** `C++`
+**技术栈：** `C++`  
+**Tech Stack:** `C++`
 
 **主要工作：**
 
@@ -76,13 +77,15 @@ A simple student management system for C++ beginners.
 - Course management
 - Data persistence
 
+---
+
 ### smart-campus-reservation
 
-智能校园预约系统，支持场地、设备等校园资源的在线预约与管理。
-
+智能校园预约系统，支持场地、设备等校园资源的在线预约与管理。  
 Smart campus reservation system for booking and managing campus resources such as venues and equipment.
 
-**技术栈：** `Java`
+**技术栈：** `Java`  
+**Tech Stack:** `Java`
 
 **主要工作：**
 
@@ -96,13 +99,15 @@ Smart campus reservation system for booking and managing campus resources such a
 - Resource status management
 - User permission control
 
+---
+
 ### travel-nav-system
 
-旅游导航系统实训项目，提供路线规划与地点导航功能。
-
+旅游导航系统实训项目，提供路线规划与地点导航功能。  
 Travel navigation system training project providing route planning and location navigation.
 
-**技术栈：** `C`
+**技术栈：** `C`  
+**Tech Stack:** `C`
 
 **主要工作：**
 
@@ -116,13 +121,17 @@ Travel navigation system training project providing route planning and location 
 - Navigation UI
 - Location information integration
 
-## GitHub 数据 / GitHub Stats
+---
+
+## 📊 GitHub 数据 / GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vae-Scrooge&show_icons=true&theme=default&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vae-Scrooge&layout=compact&hide_border=true)
 
-## 联系方式 / Contact
+---
+
+## 📫 联系方式 / Contact
 
 - Email: scroogevae@gmail.com
 - GitHub: [Vae-Scrooge](https://github.com/Vae-Scrooge)
