@@ -124,4 +124,5 @@ Travel navigation system training project providing route planning and location 
 
 ## 联系方式 / Contact
 
+- Email: scroogevae@gmail.com
 - GitHub: [Vae-Scrooge](https://github.com/Vae-Scrooge)
