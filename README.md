@@ -1,17 +1,14 @@
-# Scrooge Mcduck (Vae-Scrooge)
+<p align="center">
+  <img width="100%" src="./assets/banner.svg" alt="Vae-Scrooge - remote-cmd, Python / SSH CLI" />
+</p>
 
-做轻量、能直接跑起来的工具。主要维护 [remote-cmd](https://github.com/Vae-Scrooge/remote-cmd)，也持续整理校园与课程实训项目。
+**Indie dev · [remote-cmd](https://github.com/Vae-Scrooge/remote-cmd)（Python / SSH CLI）唯一维护者**
 
-## 关于我
+- 📦 **remote-cmd** — `pip install remote-cmd-manager`，22 stars，Linux / macOS / Windows 三平台 CI
+- 🛠 把重复的运维流程收进一个能直接装的 CLI，不堆 Ansible DSL
+- 🎓 另附 C / C++ / Java 课程与实训项目，README 均写清运行方式
 
-- 独立开发者，[remote-cmd](https://github.com/Vae-Scrooge/remote-cmd) 唯一维护者
-- 偏好把重复的运维流程收进一个能直接装的 CLI，而不是堆配置
-- 项目都尽量写清安装步骤与运行方式
-
-## 技术栈
-
-- **主力工具**：Python · SSH（Paramiko / AsyncSSH）· SQLite · Linux · Git
-- **课程与实训**：C · C++ · Java · Spring Boot · Vue · MySQL · Redis · Docker
+`Python` · `SSH (Paramiko / AsyncSSH)` · `SQLite` · `Linux` · `Git` · `C` · `C++` · `Java` · `Spring Boot` · `Vue` · `MySQL` · `Redis` · `Docker`
 
 ## 项目
 
@@ -34,14 +31,17 @@
 
 Indie developer and sole maintainer of [remote-cmd](https://github.com/Vae-Scrooge/remote-cmd). I build small, practical tools that install and run cleanly, and publish course projects with straightforward setup notes.
 
+- 📦 **remote-cmd** — `pip install remote-cmd-manager`, 22 stars, CI on Linux / macOS / Windows
+- 🛠 Turning repetitive ops workflows into a single installable CLI, without Ansible DSL
+- 🎓 Additional C / C++ / Java course projects with clear setup notes
+
 ### Stack
 
-- **Main**: Python · SSH (Paramiko / AsyncSSH) · SQLite · Linux · Git
-- **Course work**: C · C++ · Java · Spring Boot · Vue · MySQL · Redis · Docker
+`Python` · `SSH (Paramiko / AsyncSSH)` · `SQLite` · `Linux` · `Git` · `C` · `C++` · `Java` · `Spring Boot` · `Vue` · `MySQL` · `Redis` · `Docker`
 
 ### Projects
 
-- [**remote-cmd**](https://github.com/Vae-Scrooge/remote-cmd) — Lightweight Python CLI + API for managing servers over SSH: add hosts, run commands, transfer files, group hosts by tags, no Ansible DSL required. `pip install remote-cmd-manager`
+- [**remote-cmd**](https://github.com/Vae-Scrooge/remote-cmd) — Lightweight Python CLI + API for managing servers over SSH: add hosts, run commands, transfer files, group hosts by tags, no Ansible DSL required.
 - [SimpleStudentManager](https://github.com/Vae-Scrooge/SimpleStudentManager) — Course project: simple student management system for C++ beginners (C++17, CMake, CI on Linux / macOS / Windows).
 - [smart-campus-reservation](https://github.com/Vae-Scrooge/smart-campus-reservation) — Course project: campus resource reservation platform with conflict detection and a credit-score system.
 - [travel-nav-system](https://github.com/Vae-Scrooge/travel-nav-system) — Course project: console-based travel spot manager in C, with graph-based Floyd / Dijkstra shortest paths, user login and data backup.
