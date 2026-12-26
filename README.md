@@ -1,79 +1,54 @@
-## Hi there 👋
-
 # Scrooge Mcduck (Vae-Scrooge)
 
-独立开发者，remote-cmd 唯一维护者，主要做轻量化命令行工具与校园类开源项目。
+做轻量、能直接跑起来的工具。主要维护 [remote-cmd](https://github.com/Vae-Scrooge/remote-cmd)，也持续整理校园与课程实训项目。
 
----
+## 关于我
 
-## 👨‍💻 关于我
+- 独立开发者，[remote-cmd](https://github.com/Vae-Scrooge/remote-cmd) 唯一维护者
+- 偏好把重复的运维流程收进一个能直接装的 CLI，而不是堆配置
+- 项目都尽量写清安装步骤与运行方式
 
-- 独立开发者，热爱构建实用、轻量的开源工具
-- remote-cmd 唯一维护者
-- 喜欢把复杂的流程简化为好用的 CLI 或 Web 工具
-- 正在持续输出校园与生活类开源项目
+## 技术栈
 
----
+- **主力工具**：Python · SSH（Paramiko / AsyncSSH）· SQLite · Linux · Git
+- **课程与实训**：C · C++ · Java · Spring Boot · Vue · MySQL · Redis · Docker
 
-## 🛠️ 技术栈
+## 项目
 
-`Python` `Flask` `Django` `WebSocket` `React + Vite` `Docker` `Git` `Linux`
+| 项目 | 说明 | 语言 |
+| --- | --- | --- |
+| [**remote-cmd**](https://github.com/Vae-Scrooge/remote-cmd) | 轻量 Python CLI + API，通过 SSH 管理服务器：添加主机、执行命令、传输文件、按标签分组，无需 Ansible DSL。`pip install remote-cmd-manager` | Python |
+| [SimpleStudentManager](https://github.com/Vae-Scrooge/SimpleStudentManager) | 课程实训：面向 C++ 初学者的简易学生信息管理系统，C++17 + CMake，含三平台 CI | C++ |
+| [smart-campus-reservation](https://github.com/Vae-Scrooge/smart-campus-reservation) | 课程实训：面向高校的校园资源预约管理平台，支持在线预约、时间冲突检测与信用分 | Java / Vue |
+| [travel-nav-system](https://github.com/Vae-Scrooge/travel-nav-system) | 课程实训：C 语言控制台旅游景点管理系统，图结构、Floyd / Dijkstra 最短路径、用户登录与数据备份 | C |
 
----
-
-## 🚀 代表项目
-
-- **remote-cmd** — 远程命令执行工具，基于 Python + WebSocket + Flask，无需 Ansible DSL
-- **SimpleStudentManager** — 轻量级学生信息管理系统，适合 C++ 初学者
-- **smart-campus-reservation** — 智能校园预约系统，支持场地与设备在线预约（Java）
-- **travel-nav-system** — 旅游导航系统实训项目，提供路线规划与地点导航（C）
-
----
-
-## 📊 GitHub 数据
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vae-Scrooge&show_icons=true&theme=default&hide_border=true)
-
----
-
-## 📫 联系方式
+## 联系
 
 - Email: scroogevae@gmail.com
-- GitHub: [Vae-Scrooge](https://github.com/Vae-Scrooge)
+- GitHub: [@Vae-Scrooge](https://github.com/Vae-Scrooge)
 
----
-
-## About Me
-
-Indie developer and sole maintainer of remote-cmd, focused on lightweight CLI tools and campus-oriented open-source projects.
-
----
+<details>
+<summary>English</summary>
 
 ### About
 
-- Indie developer passionate about building practical, lightweight open-source tools
-- Sole maintainer of remote-cmd
-- Love simplifying complex workflows into easy-to-use CLI or Web tools
-- Continuously shipping campus and life-oriented open-source projects
+Indie developer and sole maintainer of [remote-cmd](https://github.com/Vae-Scrooge/remote-cmd). I build small, practical tools that install and run cleanly, and publish course projects with straightforward setup notes.
 
----
+### Stack
 
-### Tech Stack
+- **Main**: Python · SSH (Paramiko / AsyncSSH) · SQLite · Linux · Git
+- **Course work**: C · C++ · Java · Spring Boot · Vue · MySQL · Redis · Docker
 
-`Python` `Flask` `Django` `WebSocket` `React + Vite` `Docker` `Git` `Linux`
+### Projects
 
----
+- [**remote-cmd**](https://github.com/Vae-Scrooge/remote-cmd) — Lightweight Python CLI + API for managing servers over SSH: add hosts, run commands, transfer files, group hosts by tags, no Ansible DSL required. `pip install remote-cmd-manager`
+- [SimpleStudentManager](https://github.com/Vae-Scrooge/SimpleStudentManager) — Course project: simple student management system for C++ beginners (C++17, CMake, CI on Linux / macOS / Windows).
+- [smart-campus-reservation](https://github.com/Vae-Scrooge/smart-campus-reservation) — Course project: campus resource reservation platform with conflict detection and a credit-score system.
+- [travel-nav-system](https://github.com/Vae-Scrooge/travel-nav-system) — Course project: console-based travel spot manager in C, with graph-based Floyd / Dijkstra shortest paths, user login and data backup.
 
-### Featured Projects
-
-- **remote-cmd** — Remote command execution tool, Python + WebSocket + Flask, no Ansible DSL required
-- **SimpleStudentManager** — Lightweight student management system for C++ beginners
-- **smart-campus-reservation** — Smart campus reservation system for venues and equipment (Java)
-- **travel-nav-system** — Travel navigation system training project with route planning and location navigation (C)
-
----
-
-## Contact
+### Contact
 
 - Email: scroogevae@gmail.com
-- GitHub: [Vae-Scrooge](https://github.com/Vae-Scrooge)
+- GitHub: [@Vae-Scrooge](https://github.com/Vae-Scrooge)
+
+</details>
