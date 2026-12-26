@@ -1,5 +1,6 @@
+successfully downloaded text file (SHA: 7bf078d5edf29063ab5064904c963f99829a7da6)
 <p align="center">
-  <img width="100%" src="./assets/banner.svg" alt="Vae-Scrooge - remote-cmd, Python / SSH CLI" />
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/Vae-Scrooge/Vae-Scrooge@main/assets/banner.svg" alt="Vae-Scrooge - remote-cmd, Python / SSH CLI" />
 </p>
 
 **Indie dev · [remote-cmd](https://github.com/Vae-Scrooge/remote-cmd)（Python / SSH CLI）唯一维护者**
